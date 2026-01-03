@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "C:/Users/Nitish Deogam/Desktop/VHDL/and_gate_10/and_gate_10_isim_beh.exe" -prj "C:/Users/Nitish Deogam/Desktop/VHDL/and_gate_10/and_gate_10_beh.prj" "work.and_gate_10" 

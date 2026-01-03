@@ -1,0 +1,34 @@
+
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+use work.mainpack.all;
+
+entity shift is
+port( x: in t_data;
+      s: in t_shift;
+		y: out t_data);
+end shift;
+
+architecture Behavioral of shift is
+
+begin
+process(x,s)
+begin 
+ case s is
+  when shlop=>
+   y<= x(14 downto 0) & '0';
+  when shrop=>
+   y<= '0' & x(15 downto 0);
+  when rolop=>
+   y<= x(14 downto 0) & x(15);
+  when rorop=>
+   y<= x(0) & x(15 downto 0);
+  when shpop=>
+   y<=x;
+ end case;
+end process;
+ 
+
+end Behavioral;
+

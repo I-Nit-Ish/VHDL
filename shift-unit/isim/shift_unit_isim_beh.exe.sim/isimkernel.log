@@ -1,0 +1,28 @@
+Command line:
+   shift_unit_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  65294
+
+Thu Jul 06 11:26:55 2017
+
+
+ Elaboration Time: 0.1875 sec
+
+ Current Memory Usage: 1626.96 Meg
+
+ Total Signals          : 3
+ Total Nets             : 33
+ Total Signal Drivers   : 1
+ Total Blocks           : 3
+ Total Primitive Blocks : 3
+ Total Processes        : 1
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 393
+
+ Total Simulation Time: 0.21875 sec
+
+ Current Memory Usage: 1469.67 Meg
+
+Thu Jul 06 11:30:09 2017
+

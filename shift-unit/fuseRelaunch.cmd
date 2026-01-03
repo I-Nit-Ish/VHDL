@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "C:/Users/Nitish Deogam/Desktop/VHDL/shift-unit/shift_unit_isim_beh.exe" -prj "C:/Users/Nitish Deogam/Desktop/VHDL/shift-unit/shift_unit_beh.prj" "work.shift_unit" 

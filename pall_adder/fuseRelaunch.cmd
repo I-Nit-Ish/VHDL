@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "C:/Users/Nitish Deogam/Desktop/VHDL/pall_adder/pall_adder_isim_beh.exe" -prj "C:/Users/Nitish Deogam/Desktop/VHDL/pall_adder/pall_adder_beh.prj" "work.pall_adder" 

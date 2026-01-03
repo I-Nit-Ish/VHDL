@@ -1,0 +1,16 @@
+Running: C:\Xilinx\14.1\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -intstyle ise -incremental -lib secureip -o C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/up_isim_beh.exe -prj C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/up_beh.prj work.up 
+ISim P.15xf (signature 0xc3576ebc)
+Number of CPUs detected in this system: 4
+Turning on mult-threading, number of parallel sub-compilation jobs: 8 
+Determining compilation order of HDL files
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/control.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/trireg.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/shift.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/regarray.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/comp.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/bireg.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/alu.vhd" into library work
+Parsing VHDL file "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/microprocessor.vhd" into library work
+Starting static elaboration
+ERROR:HDLCompiler:377 - "C:/Users/Nitish Deogam/Desktop/VHDL/microprocessor/microprocessor.vhd" Line 20: Entity port s does not match with type t_shift of component port
+ERROR:Simulator:777 - Static elaboration of top level VHDL design unit up in library work failed

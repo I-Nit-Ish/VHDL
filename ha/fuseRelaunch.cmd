@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "C:/Users/Nitish Deogam/Desktop/VHDL/ha/ha_isim_beh.exe" -prj "C:/Users/Nitish Deogam/Desktop/VHDL/ha/ha_beh.prj" "work.ha" 

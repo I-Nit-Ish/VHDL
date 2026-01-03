@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "C:/Users/Nitish Deogam/Desktop/VHDL/mux128x1/mux128x1.xst" -ofn "C:/Users/Nitish Deogam/Desktop/VHDL/mux128x1/mux128x1.syr" 

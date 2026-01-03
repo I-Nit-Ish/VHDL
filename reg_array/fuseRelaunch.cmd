@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "C:/Users/Nitish Deogam/Desktop/VHDL/reg_array/reg_array_isim_beh.exe" -prj "C:/Users/Nitish Deogam/Desktop/VHDL/reg_array/reg_array_beh.prj" "work.reg_array" 

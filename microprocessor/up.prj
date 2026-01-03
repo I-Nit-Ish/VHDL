@@ -1,0 +1,8 @@
+vhdl work "control.vhd"
+vhdl work "trireg.vhd"
+vhdl work "shift.vhd"
+vhdl work "regarray.vhd"
+vhdl work "comp.vhd"
+vhdl work "bireg.vhd"
+vhdl work "alu.vhd"
+vhdl work "microprocessor.vhd"

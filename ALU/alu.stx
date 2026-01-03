@@ -1,0 +1,72 @@
+Release 14.1 - xst P.15xf (nt64)
+Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to C:/Users/Nitish Deogam/Desktop/VHDL/ALU/xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 1.00 secs
+Total CPU time to Xst completion: 0.69 secs
+ 
+--> Parameter xsthdpdir set to C:/Users/Nitish Deogam/Desktop/VHDL/ALU/xst
+
+
+Total REAL time to Xst completion: 1.00 secs
+Total CPU time to Xst completion: 0.69 secs
+ 
+--> Reading design: alu.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Parsing VHDL file "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" into library work
+ERROR:HDLCompiler:104 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 4: Cannot find <mainpack> in library <work>. Please ensure that the library was compiled, and that a library and a use clause are present in the VHDL file.
+Parsing entity <alu>.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 7: <t_data> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 8: <t_data> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 9: <t_alu> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 11: <t_data> is not declared.
+ERROR:HDLCompiler:854 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 6: Unit <alu> ignored due to previous errors.
+Parsing architecture <Behavioral> of entity <alu>.
+ERROR:HDLCompiler:374 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 14: Entity <alu> is not yet compiled.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 24: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 26: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 28: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 30: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 32: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 34: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 36: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 45: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 54: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 56: <y> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 22: <s> is not declared.
+ERROR:HDLCompiler:69 - "C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd" Line 17: <a> is not declared.
+VHDL file C:\Users\Nitish Deogam\Desktop\VHDL\ALU\alu.vhd ignored due to errors
+--> 
+
+Total memory usage is 206980 kilobytes
+
+Number of errors   :   19 (   0 filtered)
+Number of warnings :    0 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

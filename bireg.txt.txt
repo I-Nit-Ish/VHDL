@@ -1,0 +1,25 @@
+
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity bireg is
+    Port ( x : in  STD_LOGIC_VECTOR(15 downto 0);
+           s : in  STD_LOGIC;
+           y : out  STD_LOGIC_VECTOR(15 downto 0));
+end bireg;
+
+architecture Behavioral of bireg is
+
+begin
+process(s)
+begin
+if(s='1' and s'event)then
+ y<=x;
+else 
+ null;
+end if;
+end process; 
+
+
+end Behavioral;
+

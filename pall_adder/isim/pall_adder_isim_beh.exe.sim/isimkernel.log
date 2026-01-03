@@ -1,0 +1,28 @@
+Command line:
+   pall_adder_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  64566
+
+Wed Jun 28 11:02:33 2017
+
+
+ Elaboration Time: 0.171875 sec
+
+ Current Memory Usage: 1627 Meg
+
+ Total Signals          : 5
+ Total Nets             : 14
+ Total Signal Drivers   : 2
+ Total Blocks           : 2
+ Total Primitive Blocks : 2
+ Total Processes        : 1
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 374
+
+ Total Simulation Time: 0.203125 sec
+
+ Current Memory Usage: 1627 Meg
+
+Wed Jun 28 11:03:40 2017
+

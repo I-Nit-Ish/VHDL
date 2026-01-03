@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<generated_project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+
+  <!--                                                          -->
+
+  <!--             For tool use only. Do not edit.              -->
+
+  <!--                                                          -->
+
+  <!-- ProjectNavigator created generated project file.         -->
+
+  <!-- For use in tracking generated file and other information -->
+
+  <!-- allowing preservation of process status.                 -->
+
+  <!--                                                          -->
+
+  <!-- Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved. -->
+
+  <version xmlns="http://www.xilinx.com/XMLSchema">11.1</version>
+
+  <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="microprocessor.xise"/>
+
+  <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="alu.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="alu.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="alu.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="bireg.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="bireg.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="bireg.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comp.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="comp.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="comp.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="control.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="control.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="control.xst"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="microprocessor.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="microprocessor.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="microprocessor.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="regarray.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="regarray.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="regarray.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="shift.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="shift.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="shift.xst"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="shift_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="shift_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="trireg.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="trireg.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="trireg.xst"/>
+    <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="up.cmd_log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="up.lso"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="up.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="up.stx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="up.syr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="up.xst"/>
+    <file xil_pn:fileType="FILE_HTML" xil_pn:name="up_summary.html"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="up_xst.xrpt"/>
+    <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="webtalk_pn.xml"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xst"/>
+  </files>
+
+  <transforms xmlns="http://www.xilinx.com/XMLSchema">
+    <transform xil_pn:end_ts="1500638692" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500638692" xil_pn:in_ck="6354305739004593725" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="alu.vhd"/>
+      <outfile xil_pn:name="bireg.vhd"/>
+      <outfile xil_pn:name="comp.vhd"/>
+      <outfile xil_pn:name="control.vhd"/>
+      <outfile xil_pn:name="microprocessor.vhd"/>
+      <outfile xil_pn:name="regarray.vhd"/>
+      <outfile xil_pn:name="shift.vhd"/>
+      <outfile xil_pn:name="trireg.vhd"/>
+    </transform>
+    <transform xil_pn:end_ts="1500638692" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="-2133392772552497904" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500638692" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="-6720749607306753298" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500638692" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="9022361856035486710" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500638692" xil_pn:in_ck="6354305739004593725" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="alu.vhd"/>
+      <outfile xil_pn:name="bireg.vhd"/>
+      <outfile xil_pn:name="comp.vhd"/>
+      <outfile xil_pn:name="control.vhd"/>
+      <outfile xil_pn:name="microprocessor.vhd"/>
+      <outfile xil_pn:name="regarray.vhd"/>
+      <outfile xil_pn:name="shift.vhd"/>
+      <outfile xil_pn:name="trireg.vhd"/>
+    </transform>
+    <transform xil_pn:end_ts="1500638700" xil_pn:in_ck="6354305739004593725" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="5054879298642092283" xil_pn:start_ts="1500638692">
+      <status xil_pn:value="FailedRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359224" xil_pn:in_ck="-1862327612405866899" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="3322407496584331218" xil_pn:start_ts="1500359223">
+      <status xil_pn:value="AbortedRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForced"/>
+      <outfile xil_pn:name="isim.cmd"/>
+      <outfile xil_pn:name="shift_isim_beh.wdb"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_schematicsToHdl" xil_pn:prop_ck="4958590004295046894" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_regenerateCores" xil_pn:prop_ck="9022361856035486710" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_SubProjectAbstractToPreProxy" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_xawsTohdl" xil_pn:prop_ck="-2133392772552497904" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_SubProjectPreToStructuralProxy" xil_pn:prop_ck="3206529612922900429" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359118" xil_pn:name="TRAN_platgen" xil_pn:prop_ck="-4120641066906235264" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1500359149" xil_pn:in_ck="6354305739004593725" xil_pn:name="TRANEXT_xstsynthesize_virtex6" xil_pn:prop_ck="-5473567389480534019" xil_pn:start_ts="1500359118">
+      <status xil_pn:value="FailedRun"/>
+      <status xil_pn:value="WarningsGenerated"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="_xmsgs/xst.xmsgs"/>
+      <outfile xil_pn:name="up.lso"/>
+      <outfile xil_pn:name="up.prj"/>
+      <outfile xil_pn:name="up.syr"/>
+      <outfile xil_pn:name="up.xst"/>
+      <outfile xil_pn:name="up_xst.xrpt"/>
+      <outfile xil_pn:name="webtalk_pn.xml"/>
+      <outfile xil_pn:name="xst"/>
+    </transform>
+  </transforms>
+
+</generated_project>

@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "C:/Users/Nitish Deogam/Desktop/VHDL/shift-unit/shift_unit.xst" -ofn "C:/Users/Nitish Deogam/Desktop/VHDL/shift-unit/shift_unit.syr" 

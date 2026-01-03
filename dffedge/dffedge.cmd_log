@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "C:/Users/Nitish Deogam/Desktop/VHDL/dffedge/dffedge.xst" -ofn "C:/Users/Nitish Deogam/Desktop/VHDL/dffedge/dffedge.syr" 

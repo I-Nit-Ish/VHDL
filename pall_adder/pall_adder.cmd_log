@@ -1,0 +1,3 @@
+xst -intstyle ise -ifn "C:/Users/Nitish Deogam/Desktop/VHDL/pall_adder/pall_adder.xst" -ofn "C:/Users/Nitish Deogam/Desktop/VHDL/pall_adder/pall_adder.syr" 
+vhdtdtfi -prj pall_adder -o "C:/Users/Nitish Deogam/Desktop/VHDL/pall_adder/pall_adder.vhi" -module pall_adder -template C:/Xilinx/14.1/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work pall_adder.vhd 
+vhdtdtfi -prj pall_adder -o "C:/Users/Nitish Deogam/Desktop/VHDL/pall_adder/pall_adder.vhi" -module pall_adder -template C:/Xilinx/14.1/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work pall_adder.vhd 
